@@ -1,0 +1,28 @@
+Name: cockpit-session-recording
+Version: 1
+Release: 29%{?dist}
+Summary: Cockpit Session Recording
+License: LGPLv2+
+
+Source: cockpit-session-recording-%{version}.tar.gz
+BuildArch: noarch
+
+Requires: cockpit-system
+Requires: tlog
+
+%define debug_package %{nil}
+
+%description
+Cockpit Session Recording
+
+%prep
+%setup -n cockpit-session-recording
+
+%install
+%make_install
+
+%files
+%{_datadir}/cockpit/*
+%{_datadir}/metainfo/*
+
+%changelog
