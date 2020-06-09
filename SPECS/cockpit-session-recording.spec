@@ -1,5 +1,5 @@
 Name: cockpit-session-recording
-Version: 3
+Version: 4
 Release: 1%{?dist}
 Summary: Cockpit Session Recording
 License: LGPLv2+
@@ -28,6 +28,15 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_datadir}/metainfo/org.cockpit-project.session-recording.metainfo.xml
 
 %changelog
+* Wed May 27 2020 Justin Stephenson <jstephen@redhat.com> - 4-1
+- Release v4
+- Update parent id in metainfo file
+- Update package manifest
+- Fix rpmmacro to resolve correct path on CentOS7
+- Handle byte-array encoded journal data
+- Don't clobber cockpit bots directory
+- Move code out of deprecated React lifecycle functions
+
 * Mon Nov 25 2019 Justin Stephenson <jstephen@redhat.com> - 3-1
 - Release v3
 - Reset Logs View on Player Rewind
@@ -49,3 +58,4 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 * Thu Apr 4 2019 Kirill Glebov <kgliebov@redhat.com> - 1-1
 - Release 1
 - First release. Includes logs correlation, player controls, journal remote support.
+#
