@@ -1,6 +1,6 @@
 Name: cockpit-session-recording
 Version: 4
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Cockpit Session Recording
 License: LGPLv2+
 URL:     https://github.com/Scribery/%{name}
@@ -28,6 +28,10 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_datadir}/metainfo/org.cockpit-project.session-recording.metainfo.xml
 
 %changelog
+* Tue Jun 23 2020 Justin Stephenson <jstephen@redhat.com> - 4-2
+- Release v4-2
+- Fix testZoomControls test
+
 * Wed May 27 2020 Justin Stephenson <jstephen@redhat.com> - 4-1
 - Release v4
 - Update parent id in metainfo file
