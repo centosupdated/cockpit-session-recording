@@ -1,6 +1,6 @@
 Name: cockpit-session-recording
-Version: 6
-Release: 2%{?dist}
+Version: 7
+Release: 1%{?dist}
 Summary: Cockpit Session Recording
 License: LGPLv2+
 URL:     https://github.com/Scribery/%{name}
@@ -28,6 +28,13 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_datadir}/metainfo/org.cockpit-project.session-recording.metainfo.xml
 
 %changelog
+* Tue Apr 27 2021 Justin Stephenson <jstephen@redhat.com> - 7-1
+- Remove bots sudo rm from Makefile
+- Use journalctl --utc for Logs view to handle DST
+- Add Applications Menu test
+- Install cockpit-packagekit in local VM
+- Set timezone for Logs Correlation test
+
 * Wed Nov 4 2020 Justin Stephenson <jstephen@redhat.com> - 6-2
 - Use journalctl --utc for Logs view to handle DST 
 - Fix testZoomSpeedControls scale selector
