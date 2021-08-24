@@ -1,6 +1,6 @@
 Name: cockpit-session-recording
 Version: 7
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Cockpit Session Recording
 License: LGPLv2+
 URL:     https://github.com/Scribery/%{name}
