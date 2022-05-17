@@ -1,5 +1,5 @@
 Name: cockpit-session-recording
-Version: 11
+Version: 11.1
 Release: 1%{?dist}
 Summary: Cockpit Session Recording
 License: LGPLv2+
@@ -29,6 +29,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/*
 %{_datadir}/metainfo/org.cockpit-project.session-recording.metainfo.xml
 
 %changelog
+* Mon Apr 18 2022 Justin Stephenson <jstephen@redhat.com> - 11.1
+- Enable SSSD files domain unconditionally rhbz#2071801
+
 * Wed Nov 17 2021 Justin Stephenson <jstephen@redhat.com> - 11-1
 - Avoid crash in unmount if journal is null
 - Sync Makefile closer to starter-kit
