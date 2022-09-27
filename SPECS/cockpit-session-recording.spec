@@ -1,6 +1,6 @@
 Name: cockpit-session-recording
-Version: 11
-Release: 2%{?dist}
+Version: 12
+Release: 1%{?dist}
 Summary: Cockpit Session Recording
 License: LGPLv2+
 URL:     https://github.com/Scribery/%{name}
@@ -28,6 +28,11 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/*.metainfo.xml
 %{_datadir}/metainfo/org.cockpit-project.session-recording.metainfo.xml
 
 %changelog
+* Mon May 23 2022 Justin Stephenson <jstephen@redhat.com> - 12-1
+- Drop moment.js dependency
+- Tests: Assert pause state with a later command in rec1
+- CI: Update image to ubuntu 20.04
+
 * Thu Nov 18 2021 Justin Stephenson <jstephen@redhat.com> - 11-2
 - Workaround cockpit-ws selinux guestfs issue
 
